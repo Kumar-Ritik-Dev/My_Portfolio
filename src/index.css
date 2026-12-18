@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0a0c10;
+    color: #f3f4f6;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle editorial radial spotlight & glass utilities */
+.hero-rim-glow {
+  background: radial-gradient(
+    circle at 50% 48%,
+    rgba(56, 189, 248, 0.14) 0%,
+    rgba(56, 189, 248, 0.04) 38%,
+    rgba(10, 12, 16, 0) 72%
+  );
+}
+
+.text-outline-subtle {
+  -webkit-text-stroke: 1px rgba(243, 244, 246, 0.16);
+  color: transparent;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
